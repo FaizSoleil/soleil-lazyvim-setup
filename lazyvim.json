@@ -1,10 +1,6 @@
 {
   "extras": [
-    "lazyvim.plugins.extras.coding.yanky",
-    "lazyvim.plugins.extras.lang.git",
-    "lazyvim.plugins.extras.lang.java",
-    "lazyvim.plugins.extras.lang.typescript",
-    "lazyvim.plugins.extras.lang.typescript.vtsls"
+    "lazyvim.plugins.extras.lang.git"
   ],
   "install_version": 8,
   "news": {
